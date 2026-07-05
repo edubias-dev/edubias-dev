@@ -20,14 +20,6 @@ Aqui estão algumas das soluções independentes que desenvolvi para aplicar con
 
 ---
 
-### 📊 Estatísticas do GitHub
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=edubias-dev&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de edubias-dev" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edubias-dev&layout=compact&theme=dark" alt="Linguagens mais usadas por edubias-dev" height="150" />
-</p>
-
----
-
 ### 📬 Vamos nos conectar?
 - **LinkedIn:** [Acesse meu perfil aqui](www.linkedin.com/in/carlos-eduardo-dev-
 )
